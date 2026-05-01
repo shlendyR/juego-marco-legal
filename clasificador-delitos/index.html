@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clasificador de Delitos</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section id="pantalla-menu" class="pantalla pantalla-activa">
+        <div class="menu">
+          <p class="etiqueta">Arcade educativo</p>
+          <h1>Clasificador de Delitos</h1>
+          <p class="descripcion">
+            Clasifica cada delito informatico en su categoria legal correcta
+            antes de que caiga al fondo.
+          </p>
+
+          <div class="instrucciones" aria-label="Instrucciones del juego">
+            <p>Arrastra cada delito que cae y sueltalo en la caja legal correcta.</p>
+            <p>Respuesta correcta: +10 puntos. Error o delito perdido: -1 vida.</p>
+          </div>
+
+          <button id="btn-jugar" class="btn-principal" type="button">
+            Jugar
+          </button>
+        </div>
+      </section>
+
+      <section id="pantalla-juego" class="pantalla" aria-label="Area de juego">
+        <header class="barra-estado">
+          <div>
+            <span class="estado-label">Puntos</span>
+            <strong id="puntos">0</strong>
+          </div>
+          <div>
+            <span class="estado-label">Vidas</span>
+            <strong id="vidas">3</strong>
+          </div>
+          <div>
+            <span class="estado-label">Tiempo</span>
+            <strong id="tiempo">60</strong>
+          </div>
+        </header>
+
+        <div id="area-juego" class="area-juego">
+          <div id="mensaje" class="mensaje" aria-live="polite"></div>
+        </div>
+
+        <div id="categorias" class="categorias" aria-label="Categorias legales"></div>
+      </section>
+
+      <section id="pantalla-final" class="pantalla">
+        <div class="resultado">
+          <p class="etiqueta">Partida finalizada</p>
+          <h2 id="titulo-final">Resultado</h2>
+          <p id="resumen-final" class="descripcion"></p>
+          <button id="btn-reiniciar" class="btn-principal" type="button">
+            Jugar otra vez
+          </button>
+          <button id="btn-menu" class="btn-secundario" type="button">
+            Volver al menu
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/datos.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/juego.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
